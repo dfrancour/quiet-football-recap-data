@@ -3909,8 +3909,14 @@
         "espn": "401873088"
       },
       "kickoff": "2026-11-29T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-11-29T21:07:30Z"
+      "status": "found",
+      "final_seen_at": "2026-11-29T21:07:30Z",
+      "video": {
+        "youtube_id": "rNUTGdo8t0Q",
+        "title": "New York Giants vs. Indianapolis Colts Game Highlights | NFL 2026 Season Week 12",
+        "published_at": "2026-11-29T21:28:17Z"
+      },
+      "detected_at": "2026-11-29T21:29:30Z"
     },
     {
       "season": 2026,
