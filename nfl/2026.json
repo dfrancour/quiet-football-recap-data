@@ -3953,8 +3953,14 @@
         "espn": "401873089"
       },
       "kickoff": "2026-11-29T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-11-29T21:23:30Z"
+      "status": "found",
+      "final_seen_at": "2026-11-29T21:23:30Z",
+      "video": {
+        "youtube_id": "Y9Ne4bTAgPg",
+        "title": "New York Jets vs Miami Dolphins Game Highlights | 2026 NFL Season Week 12",
+        "published_at": "2026-11-29T21:45:21Z"
+      },
+      "detected_at": "2026-11-29T21:46:31Z"
     },
     {
       "season": 2026,
