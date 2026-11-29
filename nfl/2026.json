@@ -3890,6 +3890,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 12,
+      "away": "BAL",
+      "home": "HOU",
+      "external_ids": {
+        "espn": "401873085"
+      },
+      "kickoff": "2026-11-29T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-11-29T21:21:30Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 12,
       "away": "NYG",
       "home": "IND",
       "external_ids": {
