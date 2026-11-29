@@ -3866,6 +3866,19 @@
         "published_at": "2026-11-27T23:05:27Z"
       },
       "detected_at": "2026-11-27T23:07:05Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 12,
+      "away": "ATL",
+      "home": "MIN",
+      "external_ids": {
+        "espn": "401873084"
+      },
+      "kickoff": "2026-11-29T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-11-29T21:00:05Z"
     }
   ]
 }
