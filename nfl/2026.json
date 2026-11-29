@@ -3896,8 +3896,14 @@
         "espn": "401873085"
       },
       "kickoff": "2026-11-29T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-11-29T21:21:30Z"
+      "status": "found",
+      "final_seen_at": "2026-11-29T21:21:30Z",
+      "video": {
+        "youtube_id": "2UOGxHxrq1w",
+        "title": "Baltimore Ravens vs. Houston Texans Game Highlights | NFL 2026 Season Week 12",
+        "published_at": "2026-11-29T21:35:31Z"
+      },
+      "detected_at": "2026-11-29T21:36:31Z"
     },
     {
       "season": 2026,
