@@ -4067,8 +4067,14 @@
         "espn": "401873094"
       },
       "kickoff": "2026-12-01T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-01T04:17:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-01T04:17:05Z",
+      "video": {
+        "youtube_id": "xKogXztzgqM",
+        "title": "Carolina Panthers vs Tampa Bay Buccaneers Game Highlights | 2026 NFL Season Week 12",
+        "published_at": "2026-12-01T04:29:47Z"
+      },
+      "detected_at": "2026-12-01T04:31:05Z"
     }
   ]
 }
