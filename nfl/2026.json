@@ -4086,8 +4086,14 @@
         "espn": "401873096"
       },
       "kickoff": "2026-12-04T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-04T04:05:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-04T04:05:05Z",
+      "video": {
+        "youtube_id": "Aqp5ymHFC0o",
+        "title": "Kansas City Chiefs vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 13",
+        "published_at": "2026-12-04T04:16:20Z"
+      },
+      "detected_at": "2026-12-04T04:18:05Z"
     }
   ]
 }
