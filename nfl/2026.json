@@ -4075,6 +4075,19 @@
         "published_at": "2026-12-01T04:29:47Z"
       },
       "detected_at": "2026-12-01T04:31:05Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 13,
+      "away": "KC",
+      "home": "LAR",
+      "external_ids": {
+        "espn": "401873096"
+      },
+      "kickoff": "2026-12-04T01:15:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-04T04:05:05Z"
     }
   ]
 }
