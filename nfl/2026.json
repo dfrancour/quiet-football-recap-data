@@ -4099,6 +4099,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 13,
+      "away": "LAC",
+      "home": "TB",
+      "external_ids": {
+        "espn": "401873101"
+      },
+      "kickoff": "2026-12-06T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-06T20:59:05Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 13,
       "away": "WSH",
       "home": "TEN",
       "external_ids": {
