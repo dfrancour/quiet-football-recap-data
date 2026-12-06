@@ -4105,8 +4105,14 @@
         "espn": "401873098"
       },
       "kickoff": "2026-12-06T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-06T21:13:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-06T21:13:30Z",
+      "video": {
+        "youtube_id": "faARBmYfDtM",
+        "title": "Detroit Lions vs. Atlanta Falcons Game Highlights | NFL 2026 Season Week 13",
+        "published_at": "2026-12-06T21:25:03Z"
+      },
+      "detected_at": "2026-12-06T21:26:30Z"
     },
     {
       "season": 2026,
