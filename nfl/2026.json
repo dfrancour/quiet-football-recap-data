@@ -4112,6 +4112,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 13,
+      "away": "JAX",
+      "home": "CHI",
+      "external_ids": {
+        "espn": "401873100"
+      },
+      "kickoff": "2026-12-06T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-06T21:14:30Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 13,
       "away": "SF",
       "home": "NYG",
       "external_ids": {
