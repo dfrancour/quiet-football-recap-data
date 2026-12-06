@@ -4124,8 +4124,14 @@
         "espn": "401873100"
       },
       "kickoff": "2026-12-06T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-06T21:14:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-06T21:14:30Z",
+      "video": {
+        "youtube_id": "JeCHKnM9n0k",
+        "title": "Jacksonville Jaguars vs Chicago Bears Game Highlights | 2026 NFL Season Week 13",
+        "published_at": "2026-12-06T21:42:38Z"
+      },
+      "detected_at": "2026-12-06T21:43:31Z"
     },
     {
       "season": 2026,
