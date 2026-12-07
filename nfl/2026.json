@@ -4295,8 +4295,14 @@
         "espn": "401873105"
       },
       "kickoff": "2026-12-06T21:25:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-07T00:31:08Z"
+      "status": "found",
+      "final_seen_at": "2026-12-07T00:31:08Z",
+      "video": {
+        "youtube_id": "i4tYnf3BbyY",
+        "title": "Buffalo Bills vs New England Patriots Game Highlights | 2026 NFL Season Week 13",
+        "published_at": "2026-12-07T01:42:28Z"
+      },
+      "detected_at": "2026-12-07T01:43:30Z"
     }
   ]
 }
