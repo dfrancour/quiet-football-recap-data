@@ -4314,8 +4314,14 @@
         "espn": "401873107"
       },
       "kickoff": "2026-12-07T01:20:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-07T04:10:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-07T04:10:05Z",
+      "video": {
+        "youtube_id": "RwSes5_Izy8",
+        "title": "Houston Texans vs Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 13",
+        "published_at": "2026-12-07T04:27:20Z"
+      },
+      "detected_at": "2026-12-07T04:28:05Z"
     }
   ]
 }
