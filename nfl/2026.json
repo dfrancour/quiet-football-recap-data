@@ -4257,8 +4257,14 @@
         "espn": "401873103"
       },
       "kickoff": "2026-12-06T21:05:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-07T00:01:36Z"
+      "status": "found",
+      "final_seen_at": "2026-12-07T00:01:36Z",
+      "video": {
+        "youtube_id": "OSeIPtGmx6o",
+        "title": "Miami Dolphins vs. Denver Broncos Game Highlights | NFL 2026 Season Week 13",
+        "published_at": "2026-12-07T00:24:52Z"
+      },
+      "detected_at": "2026-12-07T00:25:37Z"
     }
   ]
 }
