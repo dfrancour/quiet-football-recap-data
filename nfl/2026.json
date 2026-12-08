@@ -4333,8 +4333,14 @@
         "espn": "401873108"
       },
       "kickoff": "2026-12-08T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-08T04:06:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-08T04:06:05Z",
+      "video": {
+        "youtube_id": "Oic-NnPrJcU",
+        "title": "Dallas Cowboys vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 13",
+        "published_at": "2026-12-08T04:18:24Z"
+      },
+      "detected_at": "2026-12-08T04:19:05Z"
     }
   ]
 }
