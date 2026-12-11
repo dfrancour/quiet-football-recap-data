@@ -4341,6 +4341,19 @@
         "published_at": "2026-12-08T04:18:24Z"
       },
       "detected_at": "2026-12-08T04:19:05Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 14,
+      "away": "MIN",
+      "home": "NE",
+      "external_ids": {
+        "espn": "401873109"
+      },
+      "kickoff": "2026-12-11T01:15:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-11T04:21:05Z"
     }
   ]
 }
