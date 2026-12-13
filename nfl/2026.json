@@ -4371,8 +4371,14 @@
         "espn": "401873116"
       },
       "kickoff": "2026-12-13T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-13T21:24:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-13T21:24:30Z",
+      "video": {
+        "youtube_id": "AMUhLubvI1o",
+        "title": "Tampa Bay Buccaneers vs. Baltimore Ravens Game Highlights | NFL 2026 Season Week 14",
+        "published_at": "2026-12-13T22:11:30Z"
+      },
+      "detected_at": "2026-12-13T22:12:32Z"
     },
     {
       "season": 2026,
