@@ -4405,6 +4405,19 @@
         "published_at": "2026-12-13T21:04:54Z"
       },
       "detected_at": "2026-12-13T21:05:30Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 14,
+      "away": "HOU",
+      "home": "WSH",
+      "external_ids": {
+        "espn": "401873113"
+      },
+      "kickoff": "2026-12-13T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-13T21:09:30Z"
     }
   ]
 }
