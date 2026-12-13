@@ -4447,8 +4447,14 @@
         "espn": "401873117"
       },
       "kickoff": "2026-12-13T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-13T21:04:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-13T21:04:05Z",
+      "video": {
+        "youtube_id": "RgB7X4e9k64",
+        "title": "Tennessee Titans vs. Detroit Lions Game Highlights | NFL 2026 Season Week 14",
+        "published_at": "2026-12-13T22:20:30Z"
+      },
+      "detected_at": "2026-12-13T22:21:32Z"
     },
     {
       "season": 2026,
