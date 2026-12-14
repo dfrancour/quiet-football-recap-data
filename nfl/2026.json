@@ -4561,8 +4561,14 @@
         "espn": "401873121"
       },
       "kickoff": "2026-12-13T21:25:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-14T00:30:08Z"
+      "status": "found",
+      "final_seen_at": "2026-12-14T00:30:08Z",
+      "video": {
+        "youtube_id": "KFD5SqnV2Aw",
+        "title": "New York Giants vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 14",
+        "published_at": "2026-12-14T00:37:37Z"
+      },
+      "detected_at": "2026-12-14T00:38:08Z"
     },
     {
       "season": 2026,
