@@ -4542,8 +4542,14 @@
         "espn": "401873118"
       },
       "kickoff": "2026-12-13T21:05:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-14T00:11:36Z"
+      "status": "found",
+      "final_seen_at": "2026-12-14T00:11:36Z",
+      "video": {
+        "youtube_id": "nE0Zjrwqof4",
+        "title": "Los Angeles Chargers vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 14",
+        "published_at": "2026-12-14T00:34:23Z"
+      },
+      "detected_at": "2026-12-14T00:35:08Z"
     },
     {
       "season": 2026,
