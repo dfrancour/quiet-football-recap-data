@@ -4531,6 +4531,19 @@
         "published_at": "2026-12-13T21:48:11Z"
       },
       "detected_at": "2026-12-13T21:49:31Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 14,
+      "away": "LAC",
+      "home": "LV",
+      "external_ids": {
+        "espn": "401873118"
+      },
+      "kickoff": "2026-12-13T21:05:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-14T00:11:36Z"
     }
   ]
 }
