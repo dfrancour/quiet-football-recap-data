@@ -4618,8 +4618,14 @@
         "espn": "401873123"
       },
       "kickoff": "2026-12-15T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-15T04:08:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-15T04:08:05Z",
+      "video": {
+        "youtube_id": "6G8pZ_RmFJI",
+        "title": "Pittsburgh Steelers vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 14",
+        "published_at": "2026-12-15T04:24:02Z"
+      },
+      "detected_at": "2026-12-15T04:25:05Z"
     }
   ]
 }
