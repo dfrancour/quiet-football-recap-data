@@ -4607,6 +4607,19 @@
         "published_at": "2026-12-14T05:08:04Z"
       },
       "detected_at": "2026-12-14T05:09:07Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 14,
+      "away": "PIT",
+      "home": "JAX",
+      "external_ids": {
+        "espn": "401873123"
+      },
+      "kickoff": "2026-12-15T01:15:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-15T04:08:05Z"
     }
   ]
 }
