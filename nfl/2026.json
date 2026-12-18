@@ -4637,8 +4637,14 @@
         "espn": "401873124"
       },
       "kickoff": "2026-12-18T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-18T04:26:06Z"
+      "status": "found",
+      "final_seen_at": "2026-12-18T04:26:06Z",
+      "video": {
+        "youtube_id": "I7XjR4jjWFE",
+        "title": "San Francisco 49ers vs Los Angeles Chargers Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-18T04:38:44Z"
+      },
+      "detected_at": "2026-12-18T04:40:06Z"
     }
   ]
 }
