@@ -4656,8 +4656,14 @@
         "espn": "401873125"
       },
       "kickoff": "2026-12-19T22:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T00:56:09Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T00:56:09Z",
+      "video": {
+        "youtube_id": "NE_wLPHhCcE",
+        "title": "Seattle Seahawks vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T01:08:00Z"
+      },
+      "detected_at": "2026-12-20T01:09:10Z"
     }
   ]
 }
