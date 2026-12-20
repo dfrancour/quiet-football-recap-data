@@ -4727,6 +4727,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 15,
+      "away": "IND",
+      "home": "TEN",
+      "external_ids": {
+        "espn": "401873131"
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T21:09:30Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
       "away": "ATL",
       "home": "WSH",
       "external_ids": {
