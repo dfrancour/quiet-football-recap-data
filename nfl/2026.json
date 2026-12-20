@@ -4696,6 +4696,19 @@
       "kickoff": "2026-12-20T18:00:00Z",
       "status": "searching",
       "final_seen_at": "2026-12-20T20:49:05Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "CLE",
+      "home": "NYG",
+      "external_ids": {
+        "espn": "401873130"
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T21:02:05Z"
     }
   ]
 }
