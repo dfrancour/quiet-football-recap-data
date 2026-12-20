@@ -4720,8 +4720,14 @@
         "espn": "401873130"
       },
       "kickoff": "2026-12-20T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T21:02:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T21:02:05Z",
+      "video": {
+        "youtube_id": "qI6R5ZwvhF0",
+        "title": "Cleveland Browns vs. New York Giants Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T21:14:14Z"
+      },
+      "detected_at": "2026-12-20T21:15:30Z"
     },
     {
       "season": 2026,
