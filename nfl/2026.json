@@ -4664,6 +4664,19 @@
         "published_at": "2026-12-20T01:08:00Z"
       },
       "detected_at": "2026-12-20T01:09:10Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "CHI",
+      "home": "BUF",
+      "external_ids": {
+        "espn": "401873126"
+      },
+      "kickoff": "2026-12-20T01:20:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T04:35:04Z"
     }
   ]
 }
