@@ -4790,8 +4790,14 @@
         "espn": "401873127"
       },
       "kickoff": "2026-12-20T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T21:02:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T21:02:05Z",
+      "video": {
+        "youtube_id": "c3ZTkL1XTfw",
+        "title": "Atlanta Falcons vs Washington Commanders Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T21:35:43Z"
+      },
+      "detected_at": "2026-12-20T21:36:31Z"
     }
   ]
 }
