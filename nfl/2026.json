@@ -4675,8 +4675,14 @@
         "espn": "401873126"
       },
       "kickoff": "2026-12-20T01:20:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T04:35:04Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T04:35:04Z",
+      "video": {
+        "youtube_id": "V1hrKd8DQQU",
+        "title": "Chicago Bears vs Buffalo Bills Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T04:54:37Z"
+      },
+      "detected_at": "2026-12-20T04:55:05Z"
     }
   ]
 }
