@@ -4752,6 +4752,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 15,
+      "away": "BAL",
+      "home": "PIT",
+      "external_ids": {
+        "espn": "401873128"
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T21:39:31Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
       "away": "NO",
       "home": "TB",
       "external_ids": {
