@@ -4707,8 +4707,14 @@
         "espn": "401873133"
       },
       "kickoff": "2026-12-20T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T20:49:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T20:49:05Z",
+      "video": {
+        "youtube_id": "Oy1MzTjWU7M",
+        "title": "Miami Dolphins vs Green Bay Packers Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T21:27:21Z"
+      },
+      "detected_at": "2026-12-20T21:28:30Z"
     },
     {
       "season": 2026,
