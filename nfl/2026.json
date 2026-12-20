@@ -4645,6 +4645,19 @@
         "published_at": "2026-12-18T04:38:44Z"
       },
       "detected_at": "2026-12-18T04:40:06Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "SEA",
+      "home": "PHI",
+      "external_ids": {
+        "espn": "401873125"
+      },
+      "kickoff": "2026-12-19T22:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T00:56:09Z"
     }
   ]
 }
