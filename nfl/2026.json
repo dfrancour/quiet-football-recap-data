@@ -4726,8 +4726,14 @@
         "espn": "401873132"
       },
       "kickoff": "2026-12-20T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-20T21:17:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-20T21:17:30Z",
+      "video": {
+        "youtube_id": "7sLxoapGr04",
+        "title": "Jacksonville Jaguars vs Houston Texans Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-20T21:45:57Z"
+      },
+      "detected_at": "2026-12-20T21:46:31Z"
     },
     {
       "season": 2026,
