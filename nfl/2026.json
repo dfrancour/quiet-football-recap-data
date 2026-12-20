@@ -4688,6 +4688,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 15,
+      "away": "CIN",
+      "home": "CAR",
+      "external_ids": {
+        "espn": "401873129"
+      },
+      "kickoff": "2026-12-20T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-20T21:08:30Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
       "away": "MIA",
       "home": "GB",
       "external_ids": {
