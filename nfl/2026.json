@@ -4861,6 +4861,19 @@
       "kickoff": "2026-12-20T21:25:00Z",
       "status": "searching",
       "final_seen_at": "2026-12-21T00:20:36Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "DEN",
+      "home": "LV",
+      "external_ids": {
+        "espn": "401873137"
+      },
+      "kickoff": "2026-12-20T21:25:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-21T00:27:08Z"
     }
   ]
 }
