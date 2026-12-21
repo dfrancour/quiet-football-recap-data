@@ -4884,8 +4884,14 @@
         "espn": "401873137"
       },
       "kickoff": "2026-12-20T21:25:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-21T00:27:08Z"
+      "status": "found",
+      "final_seen_at": "2026-12-21T00:27:08Z",
+      "video": {
+        "youtube_id": "gkGh-ljz17E",
+        "title": "Denver Broncos vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-21T00:55:39Z"
+      },
+      "detected_at": "2026-12-21T00:56:09Z"
     }
   ]
 }
