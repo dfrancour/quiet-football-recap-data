@@ -4835,6 +4835,19 @@
         "published_at": "2026-12-20T21:35:43Z"
       },
       "detected_at": "2026-12-20T21:36:31Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "NYJ",
+      "home": "ARI",
+      "external_ids": {
+        "espn": "401873135"
+      },
+      "kickoff": "2026-12-20T21:05:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-21T00:12:36Z"
     }
   ]
 }
