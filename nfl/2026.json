@@ -4903,8 +4903,14 @@
         "espn": "401873138"
       },
       "kickoff": "2026-12-21T01:20:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-21T04:17:05Z"
+      "status": "found",
+      "final_seen_at": "2026-12-21T04:17:05Z",
+      "video": {
+        "youtube_id": "y_EQCXt68iE",
+        "title": "Detroit Lions vs Minnesota Vikings Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-21T04:36:18Z"
+      },
+      "detected_at": "2026-12-21T04:37:06Z"
     }
   ]
 }
