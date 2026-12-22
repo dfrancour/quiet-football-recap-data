@@ -4911,6 +4911,19 @@
         "published_at": "2026-12-21T04:36:18Z"
       },
       "detected_at": "2026-12-21T04:37:06Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 15,
+      "away": "NE",
+      "home": "KC",
+      "external_ids": {
+        "espn": "401873139"
+      },
+      "kickoff": "2026-12-22T01:15:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-22T04:24:06Z"
     }
   ]
 }
