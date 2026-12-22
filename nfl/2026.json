@@ -4922,8 +4922,14 @@
         "espn": "401873139"
       },
       "kickoff": "2026-12-22T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-22T04:24:06Z"
+      "status": "found",
+      "final_seen_at": "2026-12-22T04:24:06Z",
+      "video": {
+        "youtube_id": "twapPFezhe0",
+        "title": "New England Patriots vs Kansas City Chiefs Game Highlights | 2026 NFL Season Week 15",
+        "published_at": "2026-12-22T04:38:57Z"
+      },
+      "detected_at": "2026-12-22T04:40:06Z"
     }
   ]
 }
