@@ -4949,6 +4949,19 @@
         "published_at": "2026-12-25T04:35:55Z"
       },
       "detected_at": "2026-12-25T04:37:07Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
+      "away": "GB",
+      "home": "CHI",
+      "external_ids": {
+        "espn": "401873141"
+      },
+      "kickoff": "2026-12-25T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-25T21:12:06Z"
     }
   ]
 }
