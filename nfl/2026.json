@@ -4987,6 +4987,19 @@
         "published_at": "2026-12-26T01:40:08Z"
       },
       "detected_at": "2026-12-26T01:40:38Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
+      "away": "LAR",
+      "home": "SEA",
+      "external_ids": {
+        "espn": "401873143"
+      },
+      "kickoff": "2026-12-26T01:15:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-26T04:18:14Z"
     }
   ]
 }
