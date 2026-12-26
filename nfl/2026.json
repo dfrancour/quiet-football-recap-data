@@ -4998,8 +4998,14 @@
         "espn": "401873143"
       },
       "kickoff": "2026-12-26T01:15:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-26T04:18:14Z"
+      "status": "found",
+      "final_seen_at": "2026-12-26T04:18:14Z",
+      "video": {
+        "youtube_id": "4S-OBlE3pSU",
+        "title": "Los Angeles Rams vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 16 Christmas Day",
+        "published_at": "2026-12-26T04:45:21Z"
+      },
+      "detected_at": "2026-12-26T04:46:15Z"
     }
   ]
 }
