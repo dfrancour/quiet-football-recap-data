@@ -4979,8 +4979,14 @@
         "espn": "401873142"
       },
       "kickoff": "2026-12-25T21:30:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-26T00:50:37Z"
+      "status": "found",
+      "final_seen_at": "2026-12-26T00:50:37Z",
+      "video": {
+        "youtube_id": "TXUpESg0_fE",
+        "title": "Buffalo Bills vs. Denver Broncos Game Highlights | NFL 2026 Season Week 16",
+        "published_at": "2026-12-26T01:40:08Z"
+      },
+      "detected_at": "2026-12-26T01:40:38Z"
     }
   ]
 }
