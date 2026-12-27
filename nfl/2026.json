@@ -5006,6 +5006,19 @@
         "published_at": "2026-12-26T04:45:21Z"
       },
       "detected_at": "2026-12-26T04:46:15Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
+      "away": "CIN",
+      "home": "IND",
+      "external_ids": {
+        "espn": "401873145"
+      },
+      "kickoff": "2026-12-26T21:30:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-27T00:37:37Z"
     }
   ]
 }
