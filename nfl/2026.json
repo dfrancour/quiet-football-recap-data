@@ -5025,6 +5025,19 @@
         "published_at": "2026-12-27T00:49:56Z"
       },
       "detected_at": "2026-12-27T00:50:37Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
+      "away": "WSH",
+      "home": "MIN",
+      "external_ids": {
+        "espn": "401873147"
+      },
+      "kickoff": "2026-12-27T01:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-27T04:06:06Z"
     }
   ]
 }
