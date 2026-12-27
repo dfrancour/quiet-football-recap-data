@@ -5055,8 +5055,14 @@
         "espn": "401873146"
       },
       "kickoff": "2026-12-27T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-27T21:07:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-27T21:07:30Z",
+      "video": {
+        "youtube_id": "9coafCIkYWY",
+        "title": "Tampa Bay Buccaneers vs. Atlanta Falcons Game Highlights | NFL 2026 Season Week 16",
+        "published_at": "2026-12-27T21:31:45Z"
+      },
+      "detected_at": "2026-12-27T21:32:31Z"
     },
     {
       "season": 2026,
