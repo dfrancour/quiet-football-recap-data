@@ -5113,8 +5113,14 @@
         "espn": "401873144"
       },
       "kickoff": "2026-12-27T18:00:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-27T21:12:30Z"
+      "status": "found",
+      "final_seen_at": "2026-12-27T21:12:30Z",
+      "video": {
+        "youtube_id": "LbO2p8FhA5I",
+        "title": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights | 2026 NFL Season Week 16",
+        "published_at": "2026-12-27T21:27:16Z"
+      },
+      "detected_at": "2026-12-27T21:28:30Z"
     }
   ]
 }
