@@ -5068,6 +5068,19 @@
       "season": 2026,
       "season_type": "regular",
       "week": 16,
+      "away": "CLE",
+      "home": "BAL",
+      "external_ids": {
+        "espn": "401873149"
+      },
+      "kickoff": "2026-12-27T18:00:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-27T21:33:31Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
       "away": "LAC",
       "home": "MIA",
       "external_ids": {
