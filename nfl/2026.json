@@ -5017,8 +5017,14 @@
         "espn": "401873145"
       },
       "kickoff": "2026-12-26T21:30:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-27T00:37:37Z"
+      "status": "found",
+      "final_seen_at": "2026-12-27T00:37:37Z",
+      "video": {
+        "youtube_id": "od_-0cyY_Ec",
+        "title": "Cincinnati Bengals vs Indianapolis Colts Game Highlights | 2026 NFL Season Week 16",
+        "published_at": "2026-12-27T00:49:56Z"
+      },
+      "detected_at": "2026-12-27T00:50:37Z"
     }
   ]
 }
