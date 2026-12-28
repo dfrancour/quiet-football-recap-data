@@ -5188,8 +5188,14 @@
         "espn": "401873153"
       },
       "kickoff": "2026-12-27T21:25:00Z",
-      "status": "searching",
-      "final_seen_at": "2026-12-28T00:19:36Z"
+      "status": "found",
+      "final_seen_at": "2026-12-28T00:19:36Z",
+      "video": {
+        "youtube_id": "PcIhkFSZA_k",
+        "title": "San Francisco 49ers vs. Kansas City Chiefs Game Highlights | NFL 2026 Season Week 16",
+        "published_at": "2026-12-28T00:36:27Z"
+      },
+      "detected_at": "2026-12-28T00:37:37Z"
     }
   ]
 }
