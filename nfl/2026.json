@@ -5171,6 +5171,19 @@
       "kickoff": "2026-12-27T21:05:00Z",
       "status": "searching",
       "final_seen_at": "2026-12-28T00:00:35Z"
+    },
+    {
+      "season": 2026,
+      "season_type": "regular",
+      "week": 16,
+      "away": "SF",
+      "home": "KC",
+      "external_ids": {
+        "espn": "401873153"
+      },
+      "kickoff": "2026-12-27T21:25:00Z",
+      "status": "searching",
+      "final_seen_at": "2026-12-28T00:19:36Z"
     }
   ]
 }
